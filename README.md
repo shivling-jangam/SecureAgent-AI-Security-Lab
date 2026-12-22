@@ -1,4 +1,8 @@
 # SecureAgent – AI Application Security Testing & Defense Platform
+[![SecureAgent CI](https://github.com/shivling-jangam/SecureAgent-AI-Security-Lab/actions/workflows/tests.yml/badge.svg)](https://github.com/shivling-jangam/SecureAgent-AI-Security-Lab/actions)
+
+
+
 
 SecureAgent is a local AI application security laboratory for exploring security risks in LLM and retrieval-augmented generation (RAG) applications. It is intended for controlled learning and portfolio demonstrations, not production security enforcement.
 
