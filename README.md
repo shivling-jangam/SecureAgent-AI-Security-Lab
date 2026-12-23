@@ -210,3 +210,12 @@ A live macOS API smoke test using Ollama qwen3:1.7b returned HTTP 200, retrieved
 ## Learning objectives
 
 Use this repository to demonstrate practical understanding of RAG data flow, retrieval provenance, prompt-injection test design, deterministic evidence checks, API validation, and regression testing. Treat all results as scoped lab observations rather than claims of complete security.
+
+
+## Author
+
+**Shivling Jangam**  
+B.Tech AI & ML Student | Aspiring SOC Analyst
+
+- GitHub: [shivling-jangam](https://github.com/shivling-jangam)
+- LinkedIn: [Shivling Jangam](https://www.linkedin.com/in/shivling-jangam-55a37a415/)
